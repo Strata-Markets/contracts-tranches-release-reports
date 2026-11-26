@@ -1,0 +1,21 @@
+{
+  "contracts": {
+    "eth": {
+      "0xD8267D9cf9E3E860977a1A2C3A3C0832bAe32c98": {
+        "name": "K3CooldownRequestImpl",
+        "main": "./0xc/eth/K3CooldownRequestImpl/K3CooldownRequestImpl.ts",
+        "contractName": "K3CooldownRequestImpl"
+      },
+      "0x5033576481D90ABaA9DfE88D57cD52ff3e1925FB": {
+        "name": "K3StrategyV1",
+        "main": "./0xc/eth/K3StrategyV1/K3StrategyV1.ts",
+        "contractName": "K3Strategy"
+      },
+      "0x2b6147431C343f5cdF7EBF54eCC6E4F44D80B18b": {
+        "name": "K3StrategyV2",
+        "main": "./0xc/eth/K3StrategyV2/K3StrategyV2.ts",
+        "contractName": "K3Strategy"
+      }
+    }
+  }
+}

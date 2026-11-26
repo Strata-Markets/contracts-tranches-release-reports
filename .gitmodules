@@ -13,3 +13,6 @@
 [submodule "strategies/neutrl/v2.0.0/strata-contracts"]
 	path = strategies/neutrl/v2.0.0/contracts-tranches
 	url = https://github.com/Strata-Markets/contracts
+[submodule "strategies/k3/v1.1.0/contracts-tranches"]
+	path = strategies/k3/v1.1.0/contracts-tranches
+	url = https://github.com/Strata-Markets/contracts
