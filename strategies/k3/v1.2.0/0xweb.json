@@ -1,0 +1,36 @@
+{
+  "contracts": {
+    "eth": {
+      "0x605eb7D1FfC8D912f303576721602670c2E75b81": {
+        "name": "K3USDeCDOV1",
+        "main": "./0xc/eth/K3USDeCDOV1/K3USDeCDOV1.ts",
+        "contractName": "StrataCDO"
+      },
+      "0xc55B5dcfe69C3AC8f3c73Fd9Af19032364Fd63d9": {
+        "name": "K3USDeCDOV2",
+        "main": "./0xc/eth/K3USDeCDOV2/K3USDeCDOV2.ts",
+        "contractName": "StrataCDO"
+      },
+      "0xD8267D9cf9E3E860977a1A2C3A3C0832bAe32c98": {
+        "name": "K3CooldownRequestImplV1",
+        "main": "./0xc/eth/K3CooldownRequestImplV1/K3CooldownRequestImplV1.ts",
+        "contractName": "K3CooldownRequestImpl"
+      },
+      "0xC25d0898d55E1A05Be3f105387F21939Cbe358BD": {
+        "name": "K3CooldownRequestImplV2",
+        "main": "./0xc/eth/K3CooldownRequestImplV2/K3CooldownRequestImplV2.ts",
+        "contractName": "K3CooldownRequestImpl"
+      },
+      "0x2b6147431C343f5cdF7EBF54eCC6E4F44D80B18b": {
+        "name": "K3StrategyV1",
+        "main": "./0xc/eth/K3StrategyV1/K3StrategyV1.ts",
+        "contractName": "K3Strategy"
+      },
+      "0xdB3852b8F07CE4B647f3c58f27E6a4756893270b": {
+        "name": "K3StrategyV2",
+        "main": "./0xc/eth/K3StrategyV2/K3StrategyV2.ts",
+        "contractName": "K3Strategy"
+      }
+    }
+  }
+}

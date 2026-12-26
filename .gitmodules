@@ -16,3 +16,7 @@
 [submodule "strategies/k3/v1.1.0/contracts-tranches"]
 	path = strategies/k3/v1.1.0/contracts-tranches
 	url = https://github.com/Strata-Markets/contracts
+[submodule "strategies/k3/v1.2.0/contracts-tranches"]
+	path = strategies/k3/v1.2.0/contracts-tranches
+	url = https://github.com/Strata-Markets/contracts
+	branch = strat/k3
